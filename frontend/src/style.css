@@ -1,0 +1,91 @@
+:root {
+  --ardoise: #1F2937;
+  --ardoise-doux: #57626E;
+  --papier: #FFFFFF;
+  --fond: #F2F0EA;
+  --indigo: #3E4C8A;
+  --indigo-doux: #E7E9F5;
+  --ambre: #C17F2E;
+  --ambre-doux: #F5E6D3;
+  --ligne: #E0DED4;
+  --succes: #3D6B4F;
+  --succes-doux: #E1EEE5;
+  --danger: #B5432D;
+  --danger-doux: #F5E1DB;
+
+  --font-affiche: 'Lora', Georgia, serif;
+  --font-texte: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --rayon: 6px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--fond);
+  color: var(--ardoise);
+  font-family: var(--font-texte);
+  -webkit-font-smoothing: antialiased;
+}
+
+#app { min-height: 100vh; display: flex; flex-direction: column; }
+
+h1, h2, h3 {
+  font-family: var(--font-affiche);
+  font-weight: 600;
+  color: var(--ardoise);
+  margin: 0;
+}
+
+a { color: var(--indigo); text-decoration: none; }
+
+.repere {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ardoise-doux);
+}
+
+.conteneur {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+button { font-family: var(--font-texte); cursor: pointer; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid var(--indigo);
+  background: var(--indigo);
+  color: white;
+  padding: 12px 22px;
+  border-radius: var(--rayon);
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.btn:hover { background: #323F70; border-color: #323F70; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+.btn-outline {
+  background: transparent;
+  color: var(--ardoise);
+  border: 1px solid var(--ligne);
+}
+.btn-outline:hover { background: var(--papier); border-color: var(--ardoise); }
+
+.carte {
+  background: var(--papier);
+  border: 1px solid var(--ligne);
+  border-radius: var(--rayon);
+}
